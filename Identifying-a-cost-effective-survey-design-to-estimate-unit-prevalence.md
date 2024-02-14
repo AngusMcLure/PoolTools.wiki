@@ -1,5 +1,3 @@
-## Introduction
-
 In this tutorial, we will use PoolTools to design a cost-effective survey. The survey aims to estimate the prevalence of a vector-borne disease. We will explore how to do this using two different collection approaches. 
 
 ### 🦟 Scenario 
@@ -37,18 +35,23 @@ Now, let's use PoolTools to identify the best survey design!
 
 ## Finding the best designs
 
-### ⚙️ Initial configuration 
-
 First, **navigate to the Design tab**.
 
 Then, input the following options for each drown-down box:
 - **Survey objective: Estimate prevalence**  
 - **Survey mode: Identify cost-effective designs**  
-- **Collection strategy: Fixed sample size**  
 
-### Fixed sample size
+### 🔢 Survey design with a set number of samples
 
-Once the three options have been input, you will be presented with a **Costs** section. 
+In this approach, we will design a cost-effective survey that will provide:
+- The total number of mosquitos to catch
+- The number of pools to use
+- The number of mosquitos to catch per pool
+
+To configure the app to use this approach
+- **Set Collection strategy: Fixed sample size**
+
+Once the three options have been selected, you will be presented with a **Costs** section. 
 - **Input the costs from the table provided above**
 
 No changes are required in the next prompt, as the default values for **Prevalence** and **Within-cluster correlation** are the same as the test provided.
@@ -57,25 +60,32 @@ Next, we need to check that the **Sensitivity** and **Specificity** are correct.
 - **Click on Advanced settings** to reveal more options
 - **Select the correct Specificity option (99%)**
 
-We are ready to run the test - hit **Run!**
+We are now ready to run the test - hit **Run!**
 
-TODO: Prose to describe the expected result
+Allow a few seconds for the test to run. You should receive the results below.
 
->The optimal clustered design for a fixed sample size is to catch a total of 10 unit(s), across 2 pool(s) with 5 unit(s) each pool.
+<details><summary>Show results</summary>
+<br>
+<blockquote>
+The optimal clustered design for a fixed sample size is to catch a total of 10 unit(s), across 2 pool(s) with 5 unit(s) each pool.
+</blockquote>
+<br>
+</details>
 
-### ⌛ Fixed sampling period
+### ⌛ Survey design with a set time frame 
 
-TODO: Prose to describe the difference between collection strategies
-TODO: Prose to configure new settings
+In this approach, we will design a cost-effective survey that provides a bit more flexibility by allowing collection to occur over time.
 
-Settings:
-- Pooling strategy: Max size  
-- Catch mean: 10  
-- Catch variance: 13  
+First, configure the settings:
+- **Pooling strategy: Max size** 
+- **Catch mean: 10**  
+- **Catch variance: 13**
 
-TODO: Prose to describe expected results
+Next, input the remaining settings from the previous approach.
 
-<details><summary>Show output</summary>
+Hit **Run!**
+
+<details><summary>Show results</summary>
 <br>
 <blockquote>
 <p>The optimal strategy for a fixed sampling period is to distribute units in pool(s) of size 5 with any remainder placed in a single smaller pool.</p>
@@ -83,3 +93,7 @@ TODO: Prose to describe expected results
 <p>We expect an average of 10 unit(s) caught per cluster (variance: 13 ).</p>
 </blockquote>
 </details>
+
+## Where to go from here?
+
+- [[Pooling strategies]]
