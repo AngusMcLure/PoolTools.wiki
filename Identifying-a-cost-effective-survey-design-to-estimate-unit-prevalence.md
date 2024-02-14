@@ -1,11 +1,9 @@
 ## Introduction
 
-In this tutorial, we will use PoolTools to design a cost-effective survey. The survey aims to estimate the prevalence of a vector-borne disease.
+In this tutorial, we will use PoolTools to design a cost-effective survey. The survey aims to estimate the prevalence of a vector-borne disease. We will explore how to do this using two different collection approaches. 
 
-### Scenario
-You have been tasked with planning a survey to determine the prevalence of malaria (the unit) in a region. One option is to sample all mosquitos you find, and check to see if malaria is present.
-
-Consider - 100 mosquitos are caught, and you find that malaria is present in 2. The prevalence of malaria based on this sample is 2%! 
+### 🦟 Scenario 
+You have been tasked with planning a survey to determine the prevalence of malaria (the unit) in a region. One option is to sample all mosquitos you find, and check to see if malaria is present. Consider - 100 mosquitos are caught, and you find that malaria is present in 2. The prevalence of malaria based on this sample is 2%! 
 
 However, testing every individual mosquito is time-consuming and costly.
 
@@ -15,11 +13,9 @@ It is far more cost-efficient if mosquitos were pooled, and each pool was tested
 
 We will use PoolTools to identify the most cost-effective solution to this.
 
-### Test details
+### 🧾 Test details  
 
-You have been provided with the details of the test that will be used for the survey. 
-
-Below are the costs required to test each unit (mosquito), pool, and cluster.
+You have been provided with the details of the test that will be used for the survey. Below are the costs required to test each unit (mosquito), pool, and cluster.
 
 | Unit                  | Cost |
 | --------------------- | ---- |
@@ -41,14 +37,14 @@ Now, let's use PoolTools to identify the best survey design!
 
 ## Finding the best designs
 
-### Initial configuration
+### ⚙️ Initial configuration 
 
 First, **navigate to the Design tab**.
 
 Then, input the following options for each drown-down box:
-	- **Survey objective: Estimate prevalence**  
-	- **Survey mode: Identify cost-effective designs**  
-	- **Collection strategy: Fixed sample size**  
+- **Survey objective: Estimate prevalence**  
+- **Survey mode: Identify cost-effective designs**  
+- **Collection strategy: Fixed sample size**  
 
 ### Fixed sample size
 
@@ -67,7 +63,7 @@ TODO: Prose to describe the expected result
 
 >The optimal clustered design for a fixed sample size is to catch a total of 10 unit(s), across 2 pool(s) with 5 unit(s) each pool.
 
-### Fixed sampling period
+### ⌛ Fixed sampling period
 
 TODO: Prose to describe the difference between collection strategies
 TODO: Prose to configure new settings
@@ -79,8 +75,11 @@ Settings:
 
 TODO: Prose to describe expected results
 
->The optimal strategy for a fixed sampling period is to distribute units in pool(s) of size 5 with any remainder placed in a single smaller pool. 
->
->Sampling should be conducted over 1 collection period(s). 
->
->We expect an average of 10 unit(s) caught per cluster (variance: 13 ).
+<details><summary>Show output</summary>
+<br>
+<blockquote>
+<p>The optimal strategy for a fixed sampling period is to distribute units in pool(s) of size 5 with any remainder placed in a single smaller pool.</p>
+<p>Sampling should be conducted over 1 collection period(s).</p>
+<p>We expect an average of 10 unit(s) caught per cluster (variance: 13 ).</p>
+</blockquote>
+</details>
