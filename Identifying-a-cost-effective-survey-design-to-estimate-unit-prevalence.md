@@ -1,0 +1,86 @@
+## Introduction
+
+In this tutorial, we will use PoolTools to design a cost-effective survey. The survey aims to estimate the prevalence of a vector-borne disease.
+
+### Scenario
+You have been tasked with planning a survey to determine the prevalence of malaria (the unit) in a region. One option is to sample all mosquitos you find, and check to see if malaria is present.
+
+Consider - 100 mosquitos are caught, and you find that malaria is present in 2. The prevalence of malaria based on this sample is 2%! 
+
+However, testing every individual mosquito is time-consuming and costly.
+
+It is far more cost-efficient if mosquitos were pooled, and each pool was tested for malaria. To proceed with the survey, we first need to know:
+- *How many pools should be tested?*
+- *How many mosquitos should be included per pool?*
+
+We will use PoolTools to identify the most cost-effective solution to this.
+
+### Test details
+
+You have been provided with the details of the test that will be used for the survey. 
+
+Below are the costs required to test each unit (mosquito), pool, and cluster.
+
+| Unit                  | Cost |
+| --------------------- | ---- |
+| Per unit (mosquito)   | $2   |
+| Per pool              | $5   |
+| Per cluster           | $10  |
+| Per collection period | $8   |
+
+From previous surveys and trials, we also know how effective the test is. Described is the prevalence of malaria in the region and how correlated the prevalence is across pools. The test is able to correctly identify all mosquitos that do not carry malaria (sensitivity), but might miss 1% of mosquitos carrying it (specificity).
+
+| Metric                     | Probability |
+| -------------------------- | ----------- |
+| Prevalence                 | 0.5%        |
+| Within-cluster correlation | 10%         |
+| Sensitivity                | 100%        |
+| Specificity                | 99%         |
+
+Now, let's use PoolTools to identify the best survey design!
+
+## Finding the best designs
+
+### Initial configuration
+
+First, **navigate to the Design tab**.
+
+Then, input the following options for each drown-down box:
+	- **Survey objective: Estimate prevalence**  
+	- **Survey mode: Identify cost-effective designs**  
+	- **Collection strategy: Fixed sample size**  
+
+### Fixed sample size
+
+Once the three options have been input, you will be presented with a **Costs** section. 
+- **Input the costs from the table provided above**
+
+No changes are required in the next prompt, as the default values for **Prevalence** and **Within-cluster correlation** are the same as the test provided.
+
+Next, we need to check that the **Sensitivity** and **Specificity** are correct. 
+- **Click on Advanced settings** to reveal more options
+- **Select the correct Specificity option (99%)**
+
+We are ready to run the test - hit **Run!**
+
+TODO: Prose to describe the expected result
+
+>The optimal clustered design for a fixed sample size is to catch a total of 10 unit(s), across 2 pool(s) with 5 unit(s) each pool.
+
+### Fixed sampling period
+
+TODO: Prose to describe the difference between collection strategies
+TODO: Prose to configure new settings
+
+Settings:
+- Pooling strategy: Max size  
+- Catch mean: 10  
+- Catch variance: 13  
+
+TODO: Prose to describe expected results
+
+>The optimal strategy for a fixed sampling period is to distribute units in pool(s) of size 5 with any remainder placed in a single smaller pool. 
+>
+>Sampling should be conducted over 1 collection period(s). 
+>
+>We expect an average of 10 unit(s) caught per cluster (variance: 13 ).
