@@ -33,7 +33,7 @@ From previous surveys and trials, we also know how effective the test is. Descri
 
 Now, let's use PoolTools to identify the best survey design!
 
-## Finding the best designs
+## Finding the best designs 🔎
 
 First, **navigate to the Design tab**.
 
@@ -94,6 +94,6 @@ Hit **Run!**
 </blockquote>
 </details>
 
-## Where to go from here?
+## Where to go from here? 🚀
 
 - [[Pooling strategies]]
