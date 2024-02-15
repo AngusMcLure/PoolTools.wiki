@@ -1,4 +1,5 @@
 **Tutorials**
+- [[Estimating marker prevalence in pooled data]]
 - [[Designing a cost-effective survey to estimate unit prevalence]]
 
 **How-to guides**
