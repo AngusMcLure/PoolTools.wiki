@@ -1,5 +1,5 @@
 **Tutorials**
-- [[Identifying a cost-effective survey design to estimate unit prevalence]]
+- [[Designing a cost-effective survey to estimate unit prevalence]]
 
 **How-to guides**
 
