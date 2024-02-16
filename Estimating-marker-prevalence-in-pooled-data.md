@@ -1,31 +1,26 @@
-In this tutorial, ...
+In this tutorial, we will use PoolTools to estimate the prevalence of a marker within a region, and how these change over time. You will be given a mock dataset of presence/absence survey results and use the different models available to estimate prevalence.
 
 ### 🪱 Scenario
-TODO: Decide on one, not malaria, LF?
+
+You have been tasked with estimating the prevalence of lymphatic filariasis (LF; commonly known as elephantiasis) within a region over time. LF infection occurs when filarial parasites are transmitted to humans through mosquitoes. You have been provided with survey results based on tests performed on pooled samples of mosquitos, where each pool is tested for the presence or absence of a LF-causing parasites.
+
+You are required to estimate the prevalence of LF in the population, and provide the following:
+- *The prevalence of LF for each Region*
+- *The prevalence of LF per year*
 
 ### 📄 The dataset
 
-TODO: Overview of data
-TODO: Image of villages and pools etc.
+- **Download the `SimpleExampleData.csv` dataset [here](https://github.com/AngusMcLure/PoolTools/blob/main/data/SimpleExampleData.csv)**.
 
-**Inspect the spreadsheet** (in i.e. Excel). What columns and information does it contain?
+Click on "Download raw data" to save it to your computer.
 
-<details><summary>Show columns</summary>
-<br>
+- **Inspect the spreadsheet** (in i.e. Excel). What columns and information does it contain?
 
-| Column name | Description                                          |  
-| ----------- | ---------------------------------------------------- |  
-| NumInPool   | The number of units collected in the pool; pool size |  
-| Site        |                                                      |  
-| Village     |                                                      |  
-| Year        | Collection year (starts at 0)                        |  
-| Region      |                                                      |  
-| Result      | 0 = negative for marker; 1 = positive for marker     |  
+Each row in the spreadsheet contains results for each pool that was tested. 
+- Result: indicates whether a LF parasite was detected (1 = present; 0 = absent)
+- NumInPool: indicates how many units, i.e. mosquitoes, were included in the pool
 
-<br>
-</details>
-
-TODO: Note on sampling structure, or link to explainer [[Hierarchical sampling structure]]
+The Site, Village, Year and Region are metadata columns that uniquely describe the pool. For more information about the values within these columns, please see the explanation on [[Hierarchical sampling structure]].  
 
 ## Analysis 🖩
 
@@ -39,7 +34,7 @@ Next, we need to specify two columns in the uploaded data:
 
 ### 📅 Estimating disease prevalence by place and time
 
-We will now estimate the prevalence of X separately for each region and year.
+We will now estimate the prevalence of LF separately for each region and year.
 
 Under **Stratify data by:** select the checkboxes for:
 - **Region**
