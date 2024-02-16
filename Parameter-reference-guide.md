@@ -1,3 +1,7 @@
+## Analyse  
+
+## Design
+
 ### Design initialisation
 
 These selections are mandatory. They are used to configure the interface with the correct settings that align with the specific analysis and survey goals.
@@ -34,7 +38,7 @@ These selections are mandatory. They are used to configure the interface with th
 
 ---
 
-**Name:** Collection strategy 
+**Name:** Collection strategy  
 **label_id:** `optsTrapping`  
 **Type:** dropdown  
 **Required:** true  
