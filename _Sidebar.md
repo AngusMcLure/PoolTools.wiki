@@ -1,9 +1,10 @@
-**Tutorials**
+### Tutorials
 - [[Estimating marker prevalence in pooled data]]
 - [[Designing a cost‐effective survey to estimate marker prevalence]]
 
-**How-to guides**
+### How-to guides
 
-**Explanation**
+### Explanation
+- [[Hierarchical sampling structure]]
 
-**Reference**
+### Reference
