@@ -8,3 +8,5 @@
 - [[Hierarchical sampling structure]]
 
 ### Reference
+- [[Parameter reference guide]]
+- [[User flow diagram]]
