@@ -67,30 +67,31 @@ Allow a few seconds for the test to run. You should receive the results below.
 <details><summary>Show results</summary>
 <br>
 <blockquote>
-The optimal clustered design for a fixed sample size is to catch a total of 10 unit(s), across 2 pool(s) with 5 unit(s) each pool.
+For the given inputs, the optimal design is to sample 10 units, across 2 pools with 5 units each pool.
 </blockquote>
 <br>
 </details>
 
 ### ⌛ Survey design with a set time frame 
 
-In this approach, we will design a cost-effective survey that provides a bit more flexibility by allowing collection to occur over time.
+In this approach, we will design a cost-effective survey that provides a bit more flexibility by allowing collection to occur multiple times.
 
 First, configure the settings:
+- **Collection strategy: Fixed sampling period**
 - **Pooling strategy: Max size** 
 - **Catch mean: 10**  
 - **Catch variance: 13**
 
 Next, input the remaining settings from the previous approach.
 
-Hit **Run!**
+Hit **Run!** (This analysis may take a few minutes to complete.)
 
 <details><summary>Show results</summary>
 <br>
 <blockquote>
-<p>The optimal strategy for a fixed sampling period is to distribute units in pool(s) of size 5 with any remainder placed in a single smaller pool.</p>
-<p>Sampling should be conducted over 1 collection period(s).</p>
-<p>We expect an average of 10 unit(s) caught per cluster (variance: 13 ).</p>
+<p>For the given inputs, the optimal design is to distribute units in pools of size 5 with any remainder placed in a single smaller pool.</p>
+<p>Sampling should be conducted over 1 collection periods.</p>
+<p>We expect an average of 10 units caught per cluster (variance: 13 ).</p>
 </blockquote>
 </details>
 
