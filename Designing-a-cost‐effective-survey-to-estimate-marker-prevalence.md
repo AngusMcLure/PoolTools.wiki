@@ -18,9 +18,9 @@ You have been provided with the details of the test that will be used for the su
 | Unit                  | Cost |
 | --------------------- | ---- |
 | Per unit (mosquito)   | $2   |
-| Per pool              | $5   |
+| Per pool              | $5.5 |
 | Per cluster           | $10  |
-| Per collection period | $8   |
+| Per collection period | $8.5 |
 
 From previous surveys and trials, we also know how effective the test is. Described is the prevalence of malaria in the region and how correlated the prevalence is across pools. The test is able to correctly identify all mosquitos that do not carry malaria (sensitivity), but might miss 1% of mosquitos carrying it (specificity).
 
@@ -50,15 +50,24 @@ In this approach, we will design a cost-effective survey that will provide:
 
 To configure the app to use this approach
 - **Set Collection strategy: Fixed sample size**
+- **Clustered design?: ✔**  
 
-Once the three options have been selected, you will be presented with a **Costs** section. 
+Once all four options have been selected, you will be presented with a **Costs** section. 
 - **Input the costs from the table provided above**
+
+<details><summary>Check inputs</summary>
+<br>
+<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/becfdd5f-4f5f-4721-b63e-bdc9814a6540">
+<br>
+</details>  
 
 No changes are required in the next prompt, as the default values for **Prevalence** and **Within-cluster correlation** are the same as the test provided.
 
 Next, we need to check that the **Sensitivity** and **Specificity** are correct. 
 - **Click on Advanced settings** to reveal more options
 - **Select the correct Specificity option (99%)**
+
+The remaining options under Advanced settings can be left as is. **Max units per pool** and **Max pools per cluster** are used to limit the runtime of the calculation.
 
 We are now ready to run the test - hit **Run!**
 
@@ -67,7 +76,7 @@ Allow a few seconds for the test to run. You should receive the results below.
 <details><summary>Show results</summary>
 <br>
 <blockquote>
-For the given inputs, the optimal design is to sample 10 units, across 2 pools with 5 units each pool.
+For the given inputs, the optimal design is to sample 12 units per collection site, across 2 pools with 6 units each pool.
 </blockquote>
 <br>
 </details>
@@ -90,8 +99,8 @@ Hit **Run!** (This analysis may take a few minutes to complete.)
 <br>
 <blockquote>
 <p>For the given inputs, the optimal design is to distribute units in pools of size 5 with any remainder placed in a single smaller pool.</p>
-<p>Sampling should be conducted over 1 collection periods.</p>
-<p>We expect an average of 10 units caught per cluster (variance: 13 ).</p>
+<p>Sampling should be conducted over 1 collection period.</p>
+<p>We expect an average of 10 units caught per cluster (variance: 11 ).</p>
 </blockquote>
 </details>
 
