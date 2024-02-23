@@ -52,7 +52,7 @@ Under **Stratify data by:** select the checkboxes for:
 We find that the prevalence (`PrevMLE`) differs across Regions. Interestingly, the marker prevalence is lower across all regions in Year 1, compare to Year 0!
 
 You can further explore the data using the on-screen buttons, such as:
-- Showing more entries
+- Showing more results per page
 - Sorting columns
 - Viewing the next page
 
@@ -73,7 +73,7 @@ We will repeat the previous analysis, but apply a hierarchical model.
 - **Drag Village and Site into the 'Hierarchical variables' bucket**
 
 > [!IMPORTANT]  
-> Hierarchical variables must be ordered from the highest to lowest level (top-down in the bucket). In this example, Village should precede Site.
+> Hierarchical variables must be ordered from the highest to lowest level (top-down in the bucket). In this example, Village should be placed first, above Site.
 
 **Hit Run!** This analysis will take 1-2 minutes to complete.
 
