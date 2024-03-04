@@ -73,7 +73,7 @@ We will repeat the previous analysis, but apply a hierarchical model.
 - **Drag Village and Site into the 'Hierarchical variables' bucket**
 
 > [!IMPORTANT]  
-> Hierarchical variables must be ordered from the highest to lowest level (top-down in the bucket). In this example, Village should be placed first, above Site.
+> Hierarchical variables must be ordered from the largest sampling area, to the lowest (top-down in the bucket). In this example, Village should be placed first, above Site.
 
 **Hit Run!** This analysis will take 1-2 minutes to complete.
 
@@ -85,7 +85,10 @@ We will repeat the previous analysis, but apply a hierarchical model.
 
 </details>
 
-Compare some of the prevalence estimates between the two analyses. Note that the credible intervals (`CrlLow`, `CrlHigh`) are wider than the confidence intervals (`CILow`, `CIHigh`)!
+Compare some of the prevalence estimates between the two analyses. Note that the credible intervals (`CrlLow`, `CrlHigh`) are wider than the confidence intervals (`CILow`, `CIHigh`)!  
+
+> [!NOTE]  
+> The results will slightly differ each time Bayesian analysis is run in PoolTools due to random numbers being used for part of the calculation 
 
 ## Where to go from here? 🚀
 
