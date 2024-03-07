@@ -57,9 +57,10 @@ Once all four options have been selected, you will be presented with a **Costs**
 
 <details><summary>Check inputs</summary>
 <br>
-<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/becfdd5f-4f5f-4721-b63e-bdc9814a6540">
+<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/ce062e3d-04c7-4211-83fa-039539b454ee">
 <br>
 </details>  
+
 
 No changes are required in the next prompt, as the default values for **Prevalence** and **Within-cluster correlation** are the same as the test provided.
 
