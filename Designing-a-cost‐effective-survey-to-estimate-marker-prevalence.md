@@ -77,7 +77,7 @@ Allow a few seconds for the test to run. You should receive the results below.
 <details><summary>Show results</summary>
 <br>
 <blockquote>
-For the given inputs, the optimal design is to sample 32 units per collection site, across 4 pools with 8 units each pool.
+For the given inputs, the optimal design is to sample 28 units per collection site, across 4 pools with 7 units each pool.
 </blockquote>
 <br>
 </details>
