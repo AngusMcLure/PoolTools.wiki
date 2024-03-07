@@ -1,35 +1,35 @@
 In this tutorial, we will use PoolTools to design a cost-effective survey. The survey aims to estimate the prevalence of a vector-borne disease. We will explore how to do this using two different collection approaches. 
 
 ### 🦟 Scenario 
-You have been tasked with planning a survey to determine the prevalence of malaria (the unit) in a region. One option is to sample all mosquitos you find, and check to see if malaria is present. Consider - 100 mosquitos are caught, and you find that malaria is present in 2. The prevalence of malaria based on this sample is 2%! 
+You have been tasked with planning a survey to determine the prevalence of malaria in mosquitos (the unit) in a region. One option is to sample all mosquitos you find and check to see if malaria is present. Consider - 100 mosquitos are caught, and you find that malaria is present in 2. The prevalence of malaria based on this sample is 2%! 
 
 However, testing every individual mosquito is time-consuming and costly.
 
-It is far more cost-efficient if mosquitos were pooled, and each pool was tested for malaria. To proceed with the survey, we first need to know:
-- *How many pools should be tested?*
+It is far more cost-efficient if mosquitos are pooled, and each pool was tested for malaria. To proceed with the survey, we first need to know:
+- *How many pools should be tested from each cluster (sampling site)?*
 - *How many mosquitos should be included per pool?*
 
-We will use PoolTools to identify the most cost-effective solution to this.
+We will use PoolTools to identify a cost-effective design.
 
 ### 🧾 Test details  
 
-You have been provided with the details of the test that will be used for the survey. Below are the costs required to test each unit (mosquito), pool, and cluster.
+You have been provided with the details of the test that will be used for the survey. Below are the costs required to collect each unit (mosquito), test each pool, and set up sampling at each cluster (collection site).
 
 | Unit                  | Cost |
 | --------------------- | ---- |
-| Per unit (mosquito)   | $2   |
-| Per pool              | $5.5 |
-| Per cluster           | $10  |
-| Per collection period | $8.5 |
+| Per unit (mosquito)   | $1.2 |
+| Per pool              | $9.8 |
+| Per cluster           | $97  |
+| Per collection period | $45  |
 
-From previous surveys and trials, we also know how effective the test is. Described is the prevalence of malaria in the region and how correlated the prevalence is across pools. The test is able to correctly identify all mosquitos that do not carry malaria (sensitivity), but might miss 1% of mosquitos carrying it (specificity).
+From previous surveys and trials, we have a rough idea of how common malaria might be in the mosquitos (prevalence) and how correlated infection is at sampling sites (within-cluster correlation). We also know how accurate the test is. The test is able to correctly identify all mosquitos that *do not* carry malaria (specificity) but misses 10% of mosquitos that *do* carry malaria (sensitivity).
 
-| Metric                     | Probability |
+| Metric                     | Value       |
 | -------------------------- | ----------- |
 | Prevalence                 | 0.5%        |
 | Within-cluster correlation | 10%         |
-| Sensitivity                | 100%        |
-| Specificity                | 99%         |
+| Sensitivity                | 90%         |
+| Specificity                | 100%        |
 
 Now, let's use PoolTools to identify the best survey design!
 
@@ -65,9 +65,9 @@ No changes are required in the next prompt, as the default values for **Prevalen
 
 Next, we need to check that the **Sensitivity** and **Specificity** are correct. 
 - **Click on Advanced settings** to reveal more options
-- **Select the correct Specificity option (99%)**
+- **Select the correct Sensitivity option (90%)**
 
-The remaining options under Advanced settings can be left as is. **Max units per pool** and **Max pools per cluster** are used to limit the runtime of the calculation.
+The remaining options under Advanced settings can be left as is. **Max units per pool** and **Max pools per cluster** are used to tell the programme if there any practical or technical limits to the size of pools or number of pools per cluster (and to limit the runtime of the calculation). Leave these as is for now.
 
 We are now ready to run the test - hit **Run!**
 
@@ -76,14 +76,16 @@ Allow a few seconds for the test to run. You should receive the results below.
 <details><summary>Show results</summary>
 <br>
 <blockquote>
-For the given inputs, the optimal design is to sample 12 units per collection site, across 2 pools with 6 units each pool.
+For the given inputs, the optimal design is to sample 32 units per collection site, across 4 pools with 8 units each pool.
 </blockquote>
 <br>
 </details>
 
 ### ⌛ Survey design with a set time frame 
 
-In this approach, we will design a cost-effective survey that provides a bit more flexibility by allowing collection to occur multiple times.
+In the previous approach we assumed that you could fix the same size ahead of time (e.g. as may be possible if using human landing catches and moving to a collection site each once the required number of mosquitos have been caught). However, often collection occurs for a fixed period of time (e.g. overnight or a 24-hour period) and we don't know how many mosquitos we'll catch in a sampling period. Moreover, the number will vary from between one collection site and other. We want to design a cost-effective survey by choosing:
+- the number of collection periods (e.g. days or nights)
+- and how to pool any mosquitos that have been caught
 
 First, configure the settings:
 - **Collection strategy: Fixed sampling period**
@@ -91,16 +93,13 @@ First, configure the settings:
 - **Catch mean: 10**  
 - **Catch variance: 13**
 
-Next, input the remaining settings from the previous approach.
-
-Hit **Run!** (This analysis may take a few minutes to complete.)
 
 <details><summary>Show results</summary>
 <br>
 <blockquote>
 <p>For the given inputs, the optimal design is to distribute units in pools of size 5 with any remainder placed in a single smaller pool.</p>
-<p>Sampling should be conducted over 1 collection period.</p>
-<p>We expect an average of 10 units caught per cluster (variance: 11 ).</p>
+<p>Sampling should be conducted over 2 collection period.</p>
+<p>We expect an average of 20 units caught per cluster (variance: 26 ).</p>
 </blockquote>
 </details>
 
