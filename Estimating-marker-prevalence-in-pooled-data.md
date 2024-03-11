@@ -20,7 +20,7 @@ Each row in the spreadsheet contains results for each pool that was tested.
 - Result: indicates whether a LF parasite was detected (1 = present; 0 = absent)
 - NumInPool: indicates how many units, i.e. mosquitoes, were included in the pool
 
-The Site, Village, Year and Region are metadata columns that uniquely describe the pool. For more information about the values within these columns, please see the explanation on [[Hierarchical sampling structure]].  
+The Site, Village, Year and Region are metadata columns that uniquely describe the pool. For more information about the values within these columns, see the explanation on [[Hierarchical sampling structure]].  
 
 ## Analysis 🖩
 
@@ -49,14 +49,14 @@ Under **Stratify data by:** select the checkboxes for:
 
 </details>
 
-We find that the prevalence (`PrevMLE`) differs across Regions. Interestingly, the marker prevalence is lower across all regions in Year 1, compared to Year 0!
+We find that the prevalence differs across Regions. Interestingly, the marker prevalence is lower across all regions in Year 1, compared to Year 0!
 
 You can further explore the data using the on-screen buttons, such as:
 - Showing more results per page
 - Sorting columns
 - Viewing the next page
 
-Using one of the approaches above, find the row for Year 2 and Region D. What is the estimated prevalence (`PrevMLE`) reported?
+Using one of the approaches above, find the row for Year 2 and Region D. What is the estimated prevalence reported?
 
 <details><summary>Show answer</summary>
 <br>
@@ -85,11 +85,16 @@ We will repeat the previous analysis, but apply a hierarchical model.
 
 </details>
 
-Compare some of the prevalence estimates between the two analyses. Note that the credible intervals for the hierarchical analysis (`CrlLow`, `CrlHigh`) are wider than the confidence intervals from the previous analysis (`CILow`, `CIHigh`)! Also note that the point estimates of prevalence are usually slightly higher in the hierarchical model than in the non-hierarchical model. This is most notable when there is evidence of substantial correlation between units (mosquitos) from the same site cluster (site or village) and the sample size is small. In this case, the model can't rule out the possibility that sampling missed some of the clusters with the highest prevalence, and so must substantially adjusts the prevalence estimate upwards.
+Compare some of the prevalence estimates between the two analyses. A few observations to note are:
+- The _credible intervals_ for the hierarchical analysis are wider than the `confidence intervals` from the previous analysis  
+- The point estimates of prevalence are slightly higher in the hierarchical model than in the non-hierarchical model  
 
 > [!NOTE]  
 > The results will slightly differ each time a Bayesian analysis is run in PoolTools due to random numbers being used for part of the calculation. The hierarchical model uses a Bayesian analysis and therefore the numbers you get may vary slightly from what's shown above 
 
-## Where to go from here? 🚀
+The underlying differences between these models go beyond the scope of this tutorial. A detailed explanation can be found in [[Hierarchical sampling structure]].
 
+## Where to go from here? 🚀  
+
+- [[How-to analyse pooled data]]  
 - [[Hierarchical sampling structure]]
