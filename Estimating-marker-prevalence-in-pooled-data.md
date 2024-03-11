@@ -44,7 +44,7 @@ Under **Stratify data by:** select the checkboxes for:
 
 <details><summary>Show results</summary>
 <br>
-<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/466cd443-ad9f-4343-b5c6-47e9ed09cc46">
+<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/cfb2f7f5-7957-48ab-a275-67123577053e">
 <br>
 
 </details>
