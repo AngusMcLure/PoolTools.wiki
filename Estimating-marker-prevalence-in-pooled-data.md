@@ -79,7 +79,7 @@ We will repeat the previous analysis, but apply a hierarchical model.
 
 <details><summary>Show results</summary>
 <br>
-<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/9078b643-47a7-4593-8645-221a008b29ce
+<img src="https://github.com/AngusMcLure/PoolTools/assets/36436914/5cb58b77-a7cc-4205-bf14-c4746f53c380
 ">
 <br>
 
