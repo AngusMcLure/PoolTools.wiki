@@ -36,4 +36,4 @@ We recommend that analyses should be adjusted for hierarchy to obtain more accur
 - Reorder hierarchical variables from the largest to smallest sampling area
 - Click "Estimate prevalence"
 
-TODO: How to interpret output
+TODO: How to interpret output (Note: I think this should be a separate Reference page, else the content will quickly look like something suited for a Tutorial)
