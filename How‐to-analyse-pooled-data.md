@@ -1,4 +1,4 @@
-This how-to guide shows you how to analyse pooled data with the different models available in PoolTools. You must ensure that your dataset is formatted correctly. See [[How-to prepare your data for analysis]] for the requirements. 
+This how-to guide shows you how to analyse pooled data with the different models available in PoolTools. You must ensure that your dataset is formatted correctly. See [[How‐to prepare your data for analysis]] for the requirements. 
 
 First, upload your spreadsheet through **Upload data** and **select the columns for Results and Pool size**.  Incorrectly formatted results or pool size columns will return an error. When formatting and columns selection is correct, you can proceed with applying different models on the same uploaded data.
 
