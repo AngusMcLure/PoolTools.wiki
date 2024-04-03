@@ -12,12 +12,14 @@ You are required to estimate the prevalence of LF in the population, and provide
 
 - **Download the `SimpleExampleData.csv` dataset [here](https://github.com/AngusMcLure/PoolTools/blob/main/data/SimpleExampleData.csv)**.
 
-Click on "Download raw data" to save it to your computer.
+Click on "Raw" to download the data to your computer.  
+
+![](https://github.com/AngusMcLure/PoolTools/assets/36436914/35fca303-de5f-47e0-97f0-8360fd23fff5)  
 
 - **Inspect the spreadsheet** (in i.e. Excel). What columns and information does it contain?
 
 Each row in the spreadsheet contains results for each pool that was tested. 
-- Result: indicates whether a LF parasite was detected (1 = present; 0 = absent)
+- Result: indicates whether parasite DNA was detected in the pool (1 = present; 0 = absent)
 - NumInPool: indicates how many units, i.e. mosquitoes, were included in the pool
 
 The Site, Village, Year and Region are metadata columns that uniquely describe the pool. For more information about the values within these columns, see the explanation on [[Hierarchical sampling structure]].  
@@ -40,7 +42,7 @@ Under **Stratify data by:** select the checkboxes for:
 - **Region**
 - **Year**
 
-**Hit Run!**
+**Hit Estimate prevalence!**
 
 <details><summary>Show results</summary>
 <br>
@@ -49,14 +51,14 @@ Under **Stratify data by:** select the checkboxes for:
 
 </details>
 
-We find that the prevalence differs across Regions. Interestingly, the marker prevalence is lower across all regions in Year 1, compared to Year 0!
+We find that the prevalence differs across Regions. Interestingly, the marker prevalence is lower across all regions in 2019, compared to 2018!
 
 You can further explore the data using the on-screen buttons, such as:
 - Showing more results per page
 - Sorting columns
 - Viewing the next page
 
-Using one of the approaches above, find the row for Year 2 and Region D. What is the estimated prevalence reported?
+Using one of the approaches above, find the row for 2020 and Region D. What is the estimated prevalence reported?
 
 <details><summary>Show answer</summary>
 <br>
@@ -75,7 +77,7 @@ We will repeat the previous analysis, but apply a hierarchical model.
 > [!IMPORTANT]  
 > Hierarchical variables must be ordered from the largest sampling area, to the lowest (top-down in the bucket). In this example, Village should be placed first, above Site.
 
-**Hit Run!** This analysis will take 1-2 minutes to complete.
+**Hit Estimate prevalence!** This analysis will take 1-2 minutes to complete.
 
 <details><summary>Show results</summary>
 <br>
