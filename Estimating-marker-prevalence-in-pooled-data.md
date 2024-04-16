@@ -98,5 +98,5 @@ The underlying differences between these models go beyond the scope of this tuto
 
 ## Where to go from here? 🚀  
 
-- [[How‐to analyse pooled data]]
+- [[How to analyse pooled data]]
 - [[Hierarchical sampling structure]]
