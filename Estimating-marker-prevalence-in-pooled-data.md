@@ -1,6 +1,6 @@
 In this tutorial, we will use PoolTools to estimate the prevalence of a marker within a region, and how these change over time. You will be given a mock dataset of positive/negative results on pooled samples and use the different models available to estimate prevalence.
 
-### 🪱 Scenario
+### Scenario
 
 You analysing molecular xenomonitoring survey data for a lymphatic filariasis (LF) surveillance programme. You have been tasked with estimating the prevalence of filarial DNA within the main mosquito vector over time. You have been provided with survey results based on tests performed on pooled samples of mosquitos, where each pool is tested for the presence or absence of parasite DNA.
 
