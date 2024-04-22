@@ -12,9 +12,9 @@ You are required to estimate the prevalence of LF in the population, and provide
 
 - **Download the `SimpleExampleData.csv` dataset [here](https://github.com/AngusMcLure/PoolTools/blob/main/data/SimpleExampleData.csv)**.
 
-Click on "Raw" to download the data to your computer.  
+Click on "Download raw file" to save the data to your computer.  
 
-![](https://github.com/AngusMcLure/PoolTools/assets/36436914/35fca303-de5f-47e0-97f0-8360fd23fff5)  
+![](https://github.com/AngusMcLure/PoolTools/assets/36436914/7ac57cb0-64b2-48a7-91b6-967e9e0573fb)  
 
 - **Inspect the spreadsheet** (in i.e. Excel). What columns and information does it contain?
 
