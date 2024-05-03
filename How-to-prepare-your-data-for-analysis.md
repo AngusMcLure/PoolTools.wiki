@@ -88,5 +88,5 @@ An alternative is to renumber all the sites sequentially:
 | 0      | 12        | B      |   4  |
 | 1      | 10        | B      |   5  |
 
-## Where to from here? 🚀  
+## :rocket: Where to from here?
 - [[How to analyse pooled data]]
