@@ -1,6 +1,6 @@
 In this tutorial, we will use PoolTools to design a cost-effective survey. The survey aims to estimate the prevalence of a vector-borne disease. We will explore how to do this using two different collection approaches. 
 
-### 🦟 Scenario 
+### :mosquito: Scenario 
 You have been tasked with planning a survey to determine the prevalence of malaria in mosquitos (the unit) in a region. One option is to sample all mosquitos you find and check to see if malaria is present. Consider - 100 mosquitos are caught, and you find that malaria is present in 2. The prevalence of malaria based on this sample is 2%! 
 
 However, testing every individual mosquito is time-consuming and costly.
@@ -11,7 +11,7 @@ It is far more cost-efficient if mosquitos are pooled, and each pool was tested 
 
 We will use PoolTools to identify a cost-effective design.
 
-### 🧾 Test details  
+### :page_facing_up: Test details  
 
 You have been provided with the details of the test that will be used for the survey. Below are the costs required to collect each unit (mosquito), test each pool, and set up sampling at each cluster (collection site).
 
@@ -33,7 +33,7 @@ From previous surveys and trials, we have a rough idea of how common malaria mig
 
 Now, let's use PoolTools to identify the best survey design!
 
-## Finding the best designs 🔎
+## :detective: Finding the best designs
 
 First, **navigate to the Design tab**.
 
@@ -41,7 +41,7 @@ Then, input the following options for each drown-down box:
 - **Survey objective: Estimate prevalence**  
 - **Survey mode: Identify cost-effective designs**  
 
-### 🔢 Survey design with a set number of samples
+### :1234: Survey design with a set number of samples
 
 In this approach, we will design a cost-effective survey that will provide:
 - The total number of mosquitos to catch
@@ -82,7 +82,7 @@ For the given inputs, the optimal design is to sample 28 units per collection si
 <br>
 </details>
 
-### ⌛ Survey design with a set time frame 
+### :hourglass_flowing_sand: Survey design with a set time frame 
 
 In the previous approach we assumed that you could fix the same size ahead of time (e.g. as may be possible if using human landing catches and moving to a collection site each once the required number of mosquitos have been caught). However, often collection occurs for a fixed period of time (e.g. overnight or a 24-hour period) and we don't know how many mosquitos we'll catch in a sampling period. Moreover, the number will vary from between one collection site and other. We want to design a cost-effective survey by choosing:
 - the number of collection periods (e.g. days or nights)
@@ -104,6 +104,6 @@ First, configure the settings:
 </blockquote>
 </details>
 
-## Where to go from here? 🚀
+## :rocket: Where to go from here?
 
 - [[Pooling strategies]]
