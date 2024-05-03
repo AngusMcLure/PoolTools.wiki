@@ -1,6 +1,6 @@
 In this tutorial, we will use PoolTools to estimate the prevalence of a marker within a region, and how these change over time. You will be given a mock dataset of positive/negative results on pooled samples and use the different models available to estimate prevalence.
 
-### Scenario
+### :detective: Scenario
 
 You analysing molecular xenomonitoring survey data for a lymphatic filariasis (LF) surveillance programme. You have been tasked with estimating the prevalence of filarial DNA within the main mosquito vector over time. You have been provided with survey results based on tests performed on pooled samples of mosquitos, where each pool is tested for the presence or absence of parasite DNA.
 
@@ -8,7 +8,7 @@ You are required to estimate the prevalence of LF in the population, and provide
 - *The prevalence of LF for each Region*
 - *The prevalence of LF per year*
 
-### 📄 The dataset
+### :page_facing_up: The dataset
 
 - **Download the `SimpleExampleData.csv` dataset [here](https://github.com/AngusMcLure/PoolTools/blob/main/data/SimpleExampleData.csv)**.
 
@@ -24,7 +24,7 @@ Each row in the spreadsheet contains results for each pool that was tested.
 
 The Site, Village, Year and Region are metadata columns that uniquely describe the pool. For more information about the values within these columns, see the explanation on [[Hierarchical sampling structure]].  
 
-## Analysis 🖩
+## :bar_chart: Analysis
 
 To get started:
 - **Navigate to the Analyse tab**
@@ -34,7 +34,7 @@ Next, we need to specify two columns in the uploaded data:
 - **Test results: Result**
 - **Number of specimens per pool: NumInPool**
 
-### 📅 Estimating disease prevalence by place and time
+### :date: Estimating disease prevalence by place and time
 
 We want estimate the prevalence of LF separately for each region and year.
 
@@ -66,7 +66,7 @@ Using one of the approaches above, find the row for 2020 and Region D. What is t
 <br>
 </details>
 
-### 🪜Obtaining more accurate estimates of uncertainty by accounting for hierarchical (cluster) sampling
+### :ladder: Obtaining more accurate estimates of uncertainty by accounting for hierarchical (cluster) sampling
 
 So far, we have ignored the hierarchical (cluster) sampling structure in the survey data (i.e. villages within regions, and sites within villages). If we don't account for clustering our estimates of prevalence will be over-confident (our confidence intervals will be too narrow). This can make a practical difference if we are making a decision to start/stop an intervention based on finding that the upper confidence interval is above/below and threshold. 
 
@@ -96,7 +96,7 @@ Compare some of the prevalence estimates between the two analyses. A few observa
 
 The underlying differences between these models go beyond the scope of this tutorial. A detailed explanation can be found in [[Hierarchical sampling structure]].
 
-## Where to go from here? 🚀  
+## :rocket: Where to go from here?
 
 - [[How to analyse pooled data]]
 - [[Hierarchical sampling structure]]
