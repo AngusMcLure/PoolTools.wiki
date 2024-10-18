@@ -38,8 +38,8 @@ Now, let's use PoolTools to identify the best survey design!
 First, **navigate to the Design tab**.
 
 Then, input the following options for each drown-down box:
+- **Analysis mode: Identify cost-effective designs**  
 - **Survey objective: Estimate prevalence**  
-- **Survey mode: Identify cost-effective designs**  
 
 ### :1234: Survey design with a set number of samples
 
