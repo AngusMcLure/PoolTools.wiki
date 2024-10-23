@@ -24,7 +24,7 @@ This example shows a PoolTools-compatible table with the two required columns, a
 > All columns must be named in the first row of the dataset. Each subsequent row in your dataset must correspond to a single pool. 
 
 > [!NOTE]
-> Column names can be anything. It does not need to be strictly named as `Results` or `NumInPool`, as long as the data is in the correct format
+> Column names can be anything. It does not need to be strictly named as `Results` or `NumInPool`, as long as the data is in the correct format. 
 
 ### Required columns
 
@@ -46,11 +46,18 @@ Additional columns containing information associated with each pool can be inclu
 - sampling location (site, region, coordinates)
 - genus/species of sample collected
 
-There is no limit to the number additional columns. Each column can be in any format (i.e. numerical, text). However, you must ensure that the format of data in each column is consistent along that column.  
+There is no limit to the number of additional columns. Each column can be in any format (i.e. numerical, text). However, you must ensure that the format of data in each column is consistent along that column.  
 
-#### Ensuring clusters are uniquely identified  
+> [!NOTE]
+> There are no restrictions around the names of optional columns. You can choose whatever names best reflect your data (e.g., `House`, `Country`, `Species_name`).
+
+
+### Ensuring clusters are uniquely identified  
 
 When including information about hierarchical sampling frame (e.g. where units were sampled from sites and sites were selected from a broader region), it is critical that each cluster can be uniquely identified. Further reading on hierarchical sampling frames in PoolTools and why this is important: [[Hierarchical sampling structure]]
+
+> [!IMPORTANT]
+> It's not enough for the combination of columns specifying the hierarchy to be unique. Each different location needs to have a unique label.
 
 In the following example, sampling was conducted at two sites in region A and three sites in region B. Sites are numbered within each Region. Site 1 in Region A is different from Site 1 in Region B, however _**this is not clear**_ in the data as the sites do not have unique names.
 
@@ -87,6 +94,8 @@ An alternative is to renumber all the sites sequentially:
 | 0      | 10        | B      |   3  |
 | 0      | 12        | B      |   4  |
 | 1      | 10        | B      |   5  |
+
+
 
 ## :rocket: Where to from here?
 - [[How to analyse pooled data]]
