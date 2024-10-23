@@ -45,7 +45,9 @@ However, even surveys with large sample sizes collected from a large number of s
 
 PoolTools provides options for adjusting for cluster/hierarchical sampling.
 
-When analysing survey data you can select the option 'Adjust for hierarchical sampling?'. This option is not selected by default. See this tutorial for a worked example: [Estimating marker prevalence in pooled data](https://github.com/AngusMcLure/PoolTools/wiki/Estimating-marker-prevalence-in-pooled-data). The dataset to be analysed must include one or more columns which indicates which cluster each tested pool (i.e. row of the dataset) has been taken from. For hierarchical surveys with more than one level (e.g. village/household) the dataset should have one column for each level (e.g. columns called 'Village' and 'Household'). For more details on preparing datasets for analysis see this how-to guide: [How to prepare your data for analysis](https://github.com/AngusMcLure/PoolTools/wiki/How%E2%80%90to-prepare-your-data-for-analysis)
+When analysing survey data you can select the option 'Adjust for hierarchical sampling?'. This option is not selected by default. See this tutorial for a worked example: [Estimating marker prevalence in pooled data](https://github.com/AngusMcLure/PoolTools/wiki/Estimating-marker-prevalence-in-pooled-data). The dataset to be analysed must include one or more columns which indicates which cluster each tested pool (i.e. row of the dataset) has been taken from. For hierarchical surveys with more than one level (e.g. village/household) the dataset should have one column for each level (e.g. columns called 'Village' and 'Household'). 
+
+For more details on preparing datasets for analysis see this how-to guide: [How to prepare your data for analysis](https://github.com/AngusMcLure/PoolTools/wiki/How-to-prepare-your-data-for-analysis/)
 
 When designing a survey data you can select option 'Clustered design?' which is selected by default. See this tutorial for a worked example: [Designing a cost-effective survey to estimate marker prevalence](https://github.com/AngusMcLure/PoolTools/wiki/Designing-a-cost%E2%80%90effective-survey-to-estimate-marker-prevalence).
 
