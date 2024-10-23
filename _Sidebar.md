@@ -12,4 +12,4 @@
 ### Reference
 - [[Parameter reference guide]]
 - [[User flow diagram]]
-- [[Clustering and ICC]]
+- [[Intra‐cluster Correlation Coefficient]]
