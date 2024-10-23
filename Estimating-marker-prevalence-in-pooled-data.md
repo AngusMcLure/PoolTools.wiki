@@ -24,6 +24,9 @@ Each row in the spreadsheet contains results for each pool that was tested.
 
 The Site, Village, Year and Region are metadata columns that uniquely describe the pool. For more information about the values within these columns, see the explanation on [[Hierarchical sampling structure]].  
 
+> [!IMPORTANT]
+> Each different location (i.e., `Site` here) must be represented by a unique variable. See [How to prepare your data for analysis](https://github.com/AngusMcLure/PoolTools/wiki/How-to-prepare-your-data-for-analysis/) for more details.
+
 ## :bar_chart: Analysis
 
 To get started:
