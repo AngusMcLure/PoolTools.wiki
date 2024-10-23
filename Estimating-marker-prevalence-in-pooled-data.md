@@ -75,7 +75,7 @@ Using one of the approaches above, find the row for 2020 and Region D. What is t
 So far, we have ignored the hierarchical (cluster) sampling structure in the survey data (i.e. villages within regions, and sites within villages). If we don't account for clustering our estimates of prevalence will be over-confident (our confidence intervals will be too narrow). This can make a practical difference if we are making a decision to start/stop an intervention based on finding that the upper confidence interval is above/below and threshold. 
 
 We will repeat the previous analysis, but apply a hierarchical model.
-- **Select the checkbox for 'Adjust for hierarchical sampling?'**
+- **Select the checkbox for 'Cluster/hierarchical sampling'**
 - **Drag Village and Site into the 'Hierarchical variables' bucket**
 
 > [!IMPORTANT]  
