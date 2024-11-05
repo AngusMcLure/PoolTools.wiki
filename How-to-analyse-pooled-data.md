@@ -36,4 +36,16 @@ We recommend that analyses should be adjusted for hierarchy to obtain more accur
 - Reorder hierarchical variables from the largest to smallest sampling area
 - Click "Estimate prevalence"
 
+#### PoolTools default options
+> [!IMPORTANT]  
+> When estimating prevalence from data with hierarchical/cluster sampling in PoolTools, the user cannot control the kind of point estimate and interval used when all pools are negative. 
+
+When all pools are negative, PoolTools uses 0 as the point estimate and lower bound for the credible interval, and level posterior quantile as the upper bound of the interval.
+
+Using [PoolTestR](https://github.com/AngusMcLure/PoolTestR) gives the user greater control over the individual arguments. To conduct a hierarchical/cluster sampling analysis in PoolTestR, use the function `PoolTestR::HierPoolPrev()`. To control the kind of point estimate to use when all pools are negative, see the parameter `all.negative.pools` within `HierPoolPrev()`.
+
+For more details about this option, see the PoolTestR documentation on [CRAN](https://CRAN.R-project.org/package=PoolTestR) or [GitHub](https://github.com/AngusMcLure/PoolTestR).
+
+***
+
 TODO: How to interpret output (Note: I think this should be a separate Reference page, else the content will quickly look like something suited for a Tutorial)
