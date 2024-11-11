@@ -10,6 +10,7 @@
 - [[Hierarchical sampling structure]]
 
 ### Reference
+- [[Statistical assumptions and default values]]
+- [[Intra‐cluster Correlation Coefficient]]
 - [[Parameter reference guide]]
 - [[User flow diagram]]
-- [[Intra‐cluster Correlation Coefficient]]
